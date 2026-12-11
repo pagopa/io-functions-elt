@@ -5,7 +5,7 @@ on:
       
 jobs:
   deploy_on_prod:
-    uses: pagopa/dx/.github/workflows/legacy_deploy_pipelines.yaml@main
+    uses: pagopa/dx/.github/workflows/legacy_deploy_pipelines.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     name: Deploy on PROD WEU
     secrets: inherit
     with:
