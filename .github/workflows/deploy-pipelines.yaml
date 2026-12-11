@@ -16,7 +16,7 @@ permissions:
 jobs:
   deploy:
     name: Deploy
-    uses: pagopa/dx/.github/workflows/release-azure-appsvc-v1.yaml@main
+    uses: pagopa/dx/.github/workflows/release-azure-appsvc-v1.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     secrets: inherit
     with:
       workspace_name: io-functions-elt
